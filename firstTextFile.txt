@@ -1,3 +1,2 @@
 Hi
-This is first text file in my GitHub repo.
 My GitHub Repo name is PlaywrightAutomation.
