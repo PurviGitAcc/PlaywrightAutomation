@@ -1,2 +1,2 @@
-Hi
-My GitHub Repo name is PlaywrightAutomation.
+
+My GitHub Repo name is PlaywrightAutomation
